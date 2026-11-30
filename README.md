@@ -59,16 +59,15 @@ The analysis identified three clusters:
 - ggplot2
 - ggrepel
 
-## Repository Structure
+### Elbow Method Result
 
-```text
-regional-fiscal-clustering-kmeans/
-├── README.md
-├── scripts/
-│   └── kmeans_analysis.R
-├── images/
-└── data/
-```
+![Elbow Method](image/elbow-method.png)
+
+### Regional Cluster Map
+
+The map illustrates the distribution of the three clusters across the BAKORWIL III Malang working area.
+
+![Regional Cluster Map](image/regional-cluster-map.png)
 
 ## Notes
 
@@ -78,4 +77,4 @@ The original analysis script contains the regional data directly. The raw datase
 
 Statistical research project conducted as part of an internship at BAKORWIL III Malang.
 
-**Author:** Aisya Fatimatuz Zahra
+
